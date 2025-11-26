@@ -1,0 +1,117 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans+Pinstripe:ital@0;1&family=Funnel+Sans:ital,wght@0,300..800;1,300..800&family=Lexend:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family:"Lexend", sans-serif;
+    margin: 0;
+
+}
+
+#global-header{
+    background-image: url(https://picsum.photos/800/800/?blur);
+    background-size: cover;
+    width: 100%;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px 30px;
+    margin:0;
+   
+    
+
+}
+
+nav{
+    background-color: #ebebeb;
+    max-width: 95%;
+    margin: 0;
+    border-radius: 10px;
+   
+}
+
+nav ul{
+    margin-left:0;
+    padding: 0;
+}
+
+nav ul li{
+    list-style: none;
+    margin: 5px;
+    padding: 5px;
+    
+    
+}
+
+nav ul li a{
+    text-decoration: none;
+    
+    color: black;
+}
+
+.logo{
+    text-decoration: none;
+    font-size: 3rem;
+    font-weight: bold;
+    color: black;
+}
+
+.hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    
+    box-shadow: 1px 1px 10px 1px #8f8f8f;
+}
+
+.hoved-kort{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+
+    h2{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #bbb3b37e ;
+        min-width: 70%;
+        height: 40px;
+        border-radius: 10px;
+    }
+
+}
+
+.kort1{
+    padding: 1rem;
+    border: 2px solid #1b1b1b;
+    margin: 0.5em;
+    border-radius:5px;
+
+
+}
+.kort2{
+    padding: 1rem;
+    border: 2px solid #1b1b1b;
+    margin: 0.5em;
+    border-radius:5px;
+
+
+}
+
+.kort3{
+    padding: 1rem;
+    border: 2px solid #1b1b1b;
+    margin: 0.5em;
+    border-radius:5px;
+
+
+}
